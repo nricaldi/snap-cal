@@ -1,0 +1,385 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* SnapCalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* SnapCalApp.swift */; };
+		100000000000000000000002 /* SnapCalViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* SnapCalViewModel.swift */; };
+		100000000000000000000003 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* AppConfiguration.swift */; };
+		100000000000000000000004 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* OCRService.swift */; };
+		100000000000000000000005 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* CalendarService.swift */; };
+		100000000000000000000006 /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000006 /* ImportView.swift */; };
+		100000000000000000000007 /* ProcessingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000007 /* ProcessingView.swift */; };
+		100000000000000000000008 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* ReviewView.swift */; };
+		100000000000000000000009 /* EventEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000009 /* EventEditorView.swift */; };
+		100000000000000000000010 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000010 /* CameraPicker.swift */; };
+		100000000000000000000011 /* ExtractedEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000011 /* ExtractedEvent.swift */; };
+		100000000000000000000012 /* EventDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000012 /* EventDraft.swift */; };
+		100000000000000000000013 /* SaveSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000013 /* SaveSummary.swift */; };
+		100000000000000000000014 /* DateParsing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000014 /* DateParsing.swift */; };
+		100000000000000000000015 /* ExtractionPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000015 /* ExtractionPrompt.swift */; };
+		100000000000000000000016 /* ExtractionResponseDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000016 /* ExtractionResponseDecoder.swift */; };
+		100000000000000000000017 /* LLMExtractionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000017 /* LLMExtractionService.swift */; };
+		100000000000000000000018 /* RuleBasedScheduleExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000018 /* RuleBasedScheduleExtractor.swift */; };
+		100000000000000000000019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000019 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		200000000000000000000001 /* SnapCalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapCalApp.swift; sourceTree = "<group>"; };
+		200000000000000000000002 /* SnapCalViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapCalViewModel.swift; sourceTree = "<group>"; };
+		200000000000000000000003 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		200000000000000000000004 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		200000000000000000000005 /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarService.swift; sourceTree = "<group>"; };
+		200000000000000000000006 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportView.swift; sourceTree = "<group>"; };
+		200000000000000000000007 /* ProcessingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessingView.swift; sourceTree = "<group>"; };
+		200000000000000000000008 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		200000000000000000000009 /* EventEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventEditorView.swift; sourceTree = "<group>"; };
+		200000000000000000000010 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		200000000000000000000011 /* ExtractedEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtractedEvent.swift; sourceTree = "<group>"; };
+		200000000000000000000012 /* EventDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDraft.swift; sourceTree = "<group>"; };
+		200000000000000000000013 /* SaveSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveSummary.swift; sourceTree = "<group>"; };
+		200000000000000000000014 /* DateParsing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateParsing.swift; sourceTree = "<group>"; };
+		200000000000000000000015 /* ExtractionPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtractionPrompt.swift; sourceTree = "<group>"; };
+		200000000000000000000016 /* ExtractionResponseDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtractionResponseDecoder.swift; sourceTree = "<group>"; };
+		200000000000000000000017 /* LLMExtractionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMExtractionService.swift; sourceTree = "<group>"; };
+		200000000000000000000018 /* RuleBasedScheduleExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleBasedScheduleExtractor.swift; sourceTree = "<group>"; };
+		200000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		200000000000000000000020 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		200000000000000000000021 /* SnapCal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnapCal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000022 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		300000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		400000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				400000000000000000000002 /* SnapCal */,
+				400000000000000000000003 /* Sources/SnapCalCore */,
+				400000000000000000000004 /* Tests */,
+				200000000000000000000022 /* Package.swift */,
+				400000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		400000000000000000000002 /* SnapCal */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000001 /* SnapCalApp.swift */,
+				200000000000000000000002 /* SnapCalViewModel.swift */,
+				200000000000000000000003 /* AppConfiguration.swift */,
+				400000000000000000000006 /* Services */,
+				400000000000000000000007 /* Views */,
+				400000000000000000000008 /* Resources */,
+			);
+			path = SnapCal;
+			sourceTree = SOURCE_ROOT;
+		};
+		400000000000000000000003 /* Sources/SnapCalCore */ = {
+			isa = PBXGroup;
+			children = (
+				400000000000000000000009 /* Models */,
+				400000000000000000000010 /* Services */,
+				400000000000000000000011 /* Support */,
+			);
+			path = Sources/SnapCalCore;
+			sourceTree = SOURCE_ROOT;
+		};
+		400000000000000000000004 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Tests;
+			sourceTree = SOURCE_ROOT;
+		};
+		400000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000021 /* SnapCal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		400000000000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000004 /* OCRService.swift */,
+				200000000000000000000005 /* CalendarService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		400000000000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000006 /* ImportView.swift */,
+				200000000000000000000007 /* ProcessingView.swift */,
+				200000000000000000000008 /* ReviewView.swift */,
+				200000000000000000000009 /* EventEditorView.swift */,
+				200000000000000000000010 /* CameraPicker.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		400000000000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000019 /* Assets.xcassets */,
+				200000000000000000000020 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		400000000000000000000009 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000011 /* ExtractedEvent.swift */,
+				200000000000000000000012 /* EventDraft.swift */,
+				200000000000000000000013 /* SaveSummary.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		400000000000000000000010 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000017 /* LLMExtractionService.swift */,
+				200000000000000000000018 /* RuleBasedScheduleExtractor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		400000000000000000000011 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000014 /* DateParsing.swift */,
+				200000000000000000000015 /* ExtractionPrompt.swift */,
+				200000000000000000000016 /* ExtractionResponseDecoder.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		500000000000000000000001 /* SnapCal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000002 /* Build configuration list for PBXNativeTarget "SnapCal" */;
+			buildPhases = (
+				300000000000000000000002 /* Sources */,
+				300000000000000000000001 /* Frameworks */,
+				300000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SnapCal;
+			productName = SnapCal;
+			productReference = 200000000000000000000021 /* SnapCal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		600000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					500000000000000000000001 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 700000000000000000000001 /* Build configuration list for PBXProject "SnapCal" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 400000000000000000000001;
+			productRefGroup = 400000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				500000000000000000000001 /* SnapCal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		300000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000019 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		300000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000001 /* SnapCalApp.swift in Sources */,
+				100000000000000000000002 /* SnapCalViewModel.swift in Sources */,
+				100000000000000000000003 /* AppConfiguration.swift in Sources */,
+				100000000000000000000004 /* OCRService.swift in Sources */,
+				100000000000000000000005 /* CalendarService.swift in Sources */,
+				100000000000000000000006 /* ImportView.swift in Sources */,
+				100000000000000000000007 /* ProcessingView.swift in Sources */,
+				100000000000000000000008 /* ReviewView.swift in Sources */,
+				100000000000000000000009 /* EventEditorView.swift in Sources */,
+				100000000000000000000010 /* CameraPicker.swift in Sources */,
+				100000000000000000000011 /* ExtractedEvent.swift in Sources */,
+				100000000000000000000012 /* EventDraft.swift in Sources */,
+				100000000000000000000013 /* SaveSummary.swift in Sources */,
+				100000000000000000000014 /* DateParsing.swift in Sources */,
+				100000000000000000000015 /* ExtractionPrompt.swift in Sources */,
+				100000000000000000000016 /* ExtractionResponseDecoder.swift in Sources */,
+				100000000000000000000017 /* LLMExtractionService.swift in Sources */,
+				100000000000000000000018 /* RuleBasedScheduleExtractor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		800000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		800000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		800000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6577G4Z6FG;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SnapCal/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicoricaldi.SnapCal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		800000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6577G4Z6FG;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SnapCal/Resources/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nicoricaldi.SnapCal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700000000000000000000001 /* Build configuration list for PBXProject "SnapCal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				800000000000000000000001 /* Debug */,
+				800000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000002 /* Build configuration list for PBXNativeTarget "SnapCal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				800000000000000000000003 /* Debug */,
+				800000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 600000000000000000000001 /* Project object */;
+}
