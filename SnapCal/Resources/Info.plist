@@ -18,12 +18,8 @@
 	<string>1.0</string>
 	<key>CFBundleVersion</key>
 	<string>1</string>
-	<key>LLM_API_KEY</key>
-	<string></string>
-	<key>LLM_ENDPOINT</key>
-	<string>https://api.openai.com/v1/chat/completions</string>
-	<key>LLM_MODEL</key>
-	<string></string>
+	<key>BACKEND_BASE_URL</key>
+	<string>https://example.com</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSCalendarsFullAccessUsageDescription</key>

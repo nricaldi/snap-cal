@@ -39,7 +39,7 @@ final class ExtractionResponseDecoderTests: XCTestCase {
         """
 
         XCTAssertThrowsError(try ExtractionResponseDecoder.decodeEvents(from: content)) { error in
-            guard case LLMExtractionError.invalidResponse = error else {
+            guard case EventParsingError.invalidResponse = error else {
                 return XCTFail("Expected invalidResponse, got \(error)")
             }
         }

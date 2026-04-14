@@ -21,9 +21,8 @@
 		100000000000000000000012 /* EventDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000012 /* EventDraft.swift */; };
 		100000000000000000000013 /* SaveSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000013 /* SaveSummary.swift */; };
 		100000000000000000000014 /* DateParsing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000014 /* DateParsing.swift */; };
-		100000000000000000000015 /* ExtractionPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000015 /* ExtractionPrompt.swift */; };
 		100000000000000000000016 /* ExtractionResponseDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000016 /* ExtractionResponseDecoder.swift */; };
-		100000000000000000000017 /* LLMExtractionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000017 /* LLMExtractionService.swift */; };
+		100000000000000000000017 /* EventParsingAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000017 /* EventParsingAPIClient.swift */; };
 		100000000000000000000018 /* RuleBasedScheduleExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000018 /* RuleBasedScheduleExtractor.swift */; };
 		100000000000000000000019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000019 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
@@ -43,9 +42,8 @@
 		200000000000000000000012 /* EventDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDraft.swift; sourceTree = "<group>"; };
 		200000000000000000000013 /* SaveSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveSummary.swift; sourceTree = "<group>"; };
 		200000000000000000000014 /* DateParsing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateParsing.swift; sourceTree = "<group>"; };
-		200000000000000000000015 /* ExtractionPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtractionPrompt.swift; sourceTree = "<group>"; };
 		200000000000000000000016 /* ExtractionResponseDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtractionResponseDecoder.swift; sourceTree = "<group>"; };
-		200000000000000000000017 /* LLMExtractionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMExtractionService.swift; sourceTree = "<group>"; };
+		200000000000000000000017 /* EventParsingAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventParsingAPIClient.swift; sourceTree = "<group>"; };
 		200000000000000000000018 /* RuleBasedScheduleExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuleBasedScheduleExtractor.swift; sourceTree = "<group>"; };
 		200000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		200000000000000000000020 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -156,7 +154,7 @@
 		400000000000000000000010 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				200000000000000000000017 /* LLMExtractionService.swift */,
+				200000000000000000000017 /* EventParsingAPIClient.swift */,
 				200000000000000000000018 /* RuleBasedScheduleExtractor.swift */,
 			);
 			path = Services;
@@ -166,7 +164,6 @@
 			isa = PBXGroup;
 			children = (
 				200000000000000000000014 /* DateParsing.swift */,
-				200000000000000000000015 /* ExtractionPrompt.swift */,
 				200000000000000000000016 /* ExtractionResponseDecoder.swift */,
 			);
 			path = Support;
@@ -255,9 +252,8 @@
 				100000000000000000000012 /* EventDraft.swift in Sources */,
 				100000000000000000000013 /* SaveSummary.swift in Sources */,
 				100000000000000000000014 /* DateParsing.swift in Sources */,
-				100000000000000000000015 /* ExtractionPrompt.swift in Sources */,
 				100000000000000000000016 /* ExtractionResponseDecoder.swift in Sources */,
-				100000000000000000000017 /* LLMExtractionService.swift in Sources */,
+				100000000000000000000017 /* EventParsingAPIClient.swift in Sources */,
 				100000000000000000000018 /* RuleBasedScheduleExtractor.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

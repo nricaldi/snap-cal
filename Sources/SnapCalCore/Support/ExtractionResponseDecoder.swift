@@ -1,6 +1,6 @@
 import Foundation
 
-public enum LLMExtractionError: Error, LocalizedError, Sendable {
+public enum EventParsingError: Error, LocalizedError, Sendable {
     case missingConfiguration(String)
     case invalidResponse(String)
     case network(String)
@@ -15,29 +15,48 @@ public enum LLMExtractionError: Error, LocalizedError, Sendable {
         case .network(let message):
             return message
         case .api(let statusCode, _):
-            return "The extraction service returned status code \(statusCode)."
+            return "The backend returned status code \(statusCode)."
         }
     }
 }
 
 enum ExtractionResponseDecoder {
+    private struct ParseEventsResponse: Decodable {
+        var events: [ExtractedEvent]
+    }
+
+    static func decodeBackendResponse(from data: Data) throws -> [ExtractedEvent] {
+        do {
+            let response = try JSONDecoder().decode(ParseEventsResponse.self, from: data)
+            return deduplicatedEvents(from: response.events)
+        } catch let error as EventParsingError {
+            throw error
+        } catch {
+            throw EventParsingError.invalidResponse("The backend response was not valid event JSON.")
+        }
+    }
+
     static func decodeEvents(from content: String) throws -> [ExtractedEvent] {
         let sanitized = sanitizedJSON(from: content)
 
         guard let data = sanitized.data(using: .utf8) else {
-            throw LLMExtractionError.invalidResponse("The model response could not be decoded as UTF-8.")
+            throw EventParsingError.invalidResponse("The event JSON could not be decoded as UTF-8.")
         }
 
         let topLevelObject = try JSONSerialization.jsonObject(with: data)
         guard topLevelObject is [Any] else {
-            throw LLMExtractionError.invalidResponse("The model response was not a JSON array.")
+            throw EventParsingError.invalidResponse("The event JSON was not a JSON array.")
         }
 
         let decoded = try JSONDecoder().decode([ExtractedEvent].self, from: data)
+        return deduplicatedEvents(from: decoded)
+    }
+
+    private static func deduplicatedEvents(from events: [ExtractedEvent]) -> [ExtractedEvent] {
         var seen = Set<ExtractedEvent>()
         var deduped: [ExtractedEvent] = []
 
-        for event in decoded.map({ $0.normalized() }) {
+        for event in events.map({ $0.normalized() }) {
             guard seen.insert(event).inserted else { continue }
             deduped.append(event)
         }

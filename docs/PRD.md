@@ -19,7 +19,7 @@ Enable a user to go from **image → calendar events in under 30 seconds**.
    - Take photo  
    - Upload image  
 3. App extracts text from image (OCR)  
-4. App sends text to LLM → returns structured events  
+4. App sends text to SnapCal backend API → returns structured events  
 5. User sees review screen with detected events  
 6. User can:
    - Edit event  
@@ -39,7 +39,7 @@ Enable a user to go from **image → calendar events in under 30 seconds**.
 ### Text Extraction
 - OCR using Apple Vision framework  
 
-### Event Parsing (LLM)
+### Event Parsing (Backend API)
 - Input: raw OCR text  
 - Output: structured JSON array:
 
@@ -96,7 +96,7 @@ Enable a user to go from **image → calendar events in under 30 seconds**.
 
 ## 7. Edge Cases (Must Handle)
 - OCR returns messy or incomplete text  
-- LLM returns:
+- Backend returns:
   - No events  
   - Invalid or malformed JSON  
 
@@ -130,7 +130,6 @@ Enable a user to go from **image → calendar events in under 30 seconds**.
 ## 10. Technical Notes
 - OCR: Apple Vision framework  
 - Calendar: EventKit  
-- LLM: External API (e.g. OpenAI)  
+- Event parsing: SnapCal backend API  
 - Platform: Swift + SwiftUI  
 - Architecture: Fully client-side  
-

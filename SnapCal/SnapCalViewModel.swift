@@ -92,10 +92,10 @@ final class SnapCalViewModel: ObservableObject {
         processingMessage = "Extracting events..."
 
         do {
-            let configuration = try AppConfiguration.llmConfiguration()
-            let extractionService = LLMExtractionService(configuration: configuration)
-            let extractedEvents = try await extractionService.extractEvents(
-                from: LLMExtractionRequest(
+            let configuration = try AppConfiguration.backendConfiguration()
+            let parsingClient = EventParsingAPIClient(configuration: configuration)
+            let extractedEvents = try await parsingClient.parseEvents(
+                from: EventParsingRequest(
                     targetPerson: targetPerson.trimmingCharacters(in: .whitespacesAndNewlines),
                     ocrText: ocrText
                 )
@@ -114,7 +114,7 @@ final class SnapCalViewModel: ObservableObject {
             if fallbackEvents.isEmpty {
                 reviewMessage = "\(error.localizedDescription) You can still add events manually."
             } else {
-                reviewMessage = "The network extractor was unavailable, so these are local best-effort results."
+                reviewMessage = "The backend was unavailable, so these are local best-effort results."
             }
             stage = .review
         }

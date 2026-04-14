@@ -75,6 +75,10 @@ fastlane/Preview.html
 fastlane/test_output
 fastlane/Match/
 .env.default
+.env
+backend/.venv/
+__pycache__/
+*.pyc
 
 # Code Injection
 #
